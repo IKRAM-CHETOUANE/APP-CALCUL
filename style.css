@@ -1,0 +1,79 @@
+/* Reset léger */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Corps */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Conteneur */
+.container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 300px;
+}
+
+/* Titres */
+.h1 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+/* Labels */
+.form-label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* Champs input */
+.form-control {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Boutons */
+.btn-custom {
+  padding: 8px 12px;
+  margin: 4px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2e7be4;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-custom:hover {
+  background-color: #1558c6;
+}
+
+/* Résultat */
+#resultat {
+  display: block;
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Erreur */
+#resultat.error {
+  color: red;
+}

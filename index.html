@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculatrice</title>
+</head>
+<body>
+    <form action="" class="container">
+        <p class="h1">CALCULATRICE</p>
+        <div class="p-2">
+            <label class="h3 form-label">Number1</label><br>
+            <input type="text" id="N1" class="form-control"/><br><br>
+
+            <label class="h3 form-label">Number2</label><br>
+            <input type="text" id="N2" class="form-control"/><br><br>
+
+            <button type="button" onclick="somme()" class="btn-custom">+</button>
+            <button type="button" onclick="soustraction()" class="btn-custom">-</button>
+            <button type="button" onclick="multiplication()" class="btn-custom">*</button>
+            <button type="button" onclick="division()" class="btn-custom">/</button><br><br>
+            <label class="form-label">=Résultat</label>
+            <span id="resultat" class="form-label"></span>
+        </div>
+    </form>
+    <script src="./main.js"></script>
+</body>
+</html>
